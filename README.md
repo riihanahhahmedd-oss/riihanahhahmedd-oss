@@ -72,7 +72,7 @@ I actively explore and use Generative AI tools as part of my learning, research,
 A global job-market analysis built with SQL Server and Power BI, covering salary benchmarks, countries, role families, seniority, skills, and company trends.
 
 - [Project documentation and data quality audit](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio/tree/main/projects/Job-Market-Analysis)
-- [Corrected SQL Server script](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio/blob/main/projects/Job-Market-Analysis/JobMarket_Corrected_SQL_Server.sql)
+- [SQL Server File for Cleaning Data](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio/blob/main/projects/Job-Market-Analysis/JobMarket_Corrected_SQL_Server.sql)
 
 ### HR Analytics Executive Dashboard
 

@@ -81,6 +81,8 @@ An HR analytics project using Excel and an interactive HTML dashboard.
 - [Project story, business questions, and verified findings](./projects/HR-Analytics-Dashboard/README.md)
 - [Open interactive dashboard](https://htmlpreview.github.io/?https://raw.githubusercontent.com/riihanahhahmedd-oss/riihanahhahmedd-oss/main/projects/HR-Analytics-Dashboard/dashboard.html)
 
+---
+
 ### Portfolio Website
 
 [Open the live portfolio website](https://data-analyst-portfolio-ecru-chi.vercel.app/) · [View its source code](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio)

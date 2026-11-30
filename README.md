@@ -82,6 +82,14 @@ An HR analytics project using Excel and an interactive HTML dashboard.
 - [Project story, business questions, and verified findings](./projects/HR-Analytics-Dashboard/README.md)
 - [Open interactive dashboard](https://htmlpreview.github.io/?https://raw.githubusercontent.com/riihanahhahmedd-oss/riihanahhahmedd-oss/main/projects/HR-Analytics-Dashboard/dashboard.html)
 
+### Sales Analysis — Tableau Dashboard
+
+A sales analysis project built with Tableau and Excel, covering 4,976 sales orders, customer and product trends, and business performance insights.
+
+- [Project documentation](https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/tree/main/projects/Sales-Analysis)
+- [Data quality audit](https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/blob/main/projects/Sales-Analysis/Data_Quality_Audit.md)
+- [Tableau workbook and project files](https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/tree/main/projects/Sales-Analysis)
+
 ---
 
 ### Portfolio Website

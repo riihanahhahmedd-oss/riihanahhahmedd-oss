@@ -85,17 +85,6 @@ An HR analytics project using Excel and an interactive HTML dashboard.
 
 [Open the live portfolio website](https://data-analyst-portfolio-ecru-chi.vercel.app/) · [View its source code](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio)
 
-## Projects
-
-<div align="center">
-
-<a href="https://github.com/riihanahhahmedd-oss?tab=repositories">
- <img src="https://github-readme-stats.vercel.app/api/pin/?username=riihanahhahmedd-oss&repo=riihanahhahmedd-oss&theme=transparent&hide_border=true&title_color=9AD5A3&text_color=C9D1D9&icon_color=9AD5A3" alt="Profile repository card"/>
-</a>
-
-</div>
-
-More projects and experiments are on the way — especially around data, AI, and automation.
 
 ## GitHub Analytics
 

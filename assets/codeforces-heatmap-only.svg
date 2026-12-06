@@ -17,7 +17,6 @@
 <text x="35" y="146" class="day">Mon</text>
 <text x="35" y="196" class="day">Wed</text>
 <text x="35" y="246" class="day">Fri</text>
-<rect x="120" y="105" width="20" height="20" rx="3" fill="#293442"><title>2025-12-07</title></rect>
 <rect x="120" y="130" width="20" height="20" rx="3" fill="#293442"><title>2025-12-08</title></rect>
 <rect x="120" y="155" width="20" height="20" rx="3" fill="#293442"><title>2025-12-09</title></rect>
 <rect x="120" y="180" width="20" height="20" rx="3" fill="#293442"><title>2025-12-10</title></rect>
@@ -381,4 +380,5 @@
 <rect x="1395" y="205" width="20" height="20" rx="3" fill="#293442"><title>2026-12-03</title></rect>
 <rect x="1395" y="230" width="20" height="20" rx="3" fill="#293442"><title>2026-12-04</title></rect>
 <rect x="1395" y="255" width="20" height="20" rx="3" fill="#293442"><title>2026-12-05</title></rect>
+<rect x="1420" y="105" width="20" height="20" rx="3" fill="#293442"><title>2026-12-06</title></rect>
 </svg>

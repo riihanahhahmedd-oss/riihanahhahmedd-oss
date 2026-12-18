@@ -106,7 +106,7 @@ A sales analysis project built with Tableau and Excel, covering 4,976 sales orde
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=riihanahhahmedd-oss&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=AFC7E8&icon_color=9AB4D6&text_color=E6EDF3" alt="GitHub statistics"/>
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riihanahhahmedd-oss&layout=compact&hide_border=true&bg_color=0D1117&title_color=AFC7E8&text_color=E6EDF3" alt="Most used languages"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=riihanahhahmedd-oss&bg_color=171B22&color=AFC7E8&line=7E9BBF&point=E6EDF3&area=true&hide_border=true" alt="Contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riihanahhahmedd-oss&bg_color=171B22&color=AFC7E8&line=7E9BBF&point=E6EDF3&area=true&hide_border=true" alt="Contribution activity graph"/>
 
 <img width="85%" src="https://streak-stats.demolab.com?user=riihanahhahmedd-oss&hide_border=true&background=0D1117&ring=AFC7E8&fire=9AB4D6&currStreakLabel=AFC7E8&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub streak statistics"/>
 

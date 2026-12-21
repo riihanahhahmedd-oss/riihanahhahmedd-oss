@@ -94,7 +94,7 @@ A sales analysis project built with Tableau and Excel, covering 4,976 sales orde
 
 ### Portfolio Website
 
-[Open the live portfolio website](https://rihanah-ahmed-portfolio.vercel.app/) · [View its source code](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio)
+[Open the live portfolio website](https://rihanah-ahmed-space.vercel.app/) · [View its source code](https://github.com/riihanahhahmedd-oss/data-analyst-portfolio)
 
 
 ## GitHub Analytics
